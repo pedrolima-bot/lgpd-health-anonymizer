@@ -1,0 +1,5 @@
+id_paciente,nome,cpf,email,telefone,especialidade,adesao_tratamento_pct,observacoes_clinicas
+101,Ana Clara Souza,123.456.789-00,ana.souza@exemplo.com,(31) 99876-5432,Ortopedia,92,Paciente relatou melhora da dor lombar. Contato alternativo: ana.alt@exemplo.com
+102,Bruno Henrique Dias,987.654.321-11,bruno.dias@exemplo.com,31 98765-1234,Reabilitação,85,Retorno agendado; confirmar CPF 987.654.321-11 na recepção.
+103,Carla Mendes Rocha,456.789.123-22,carla.rocha@exemplo.com,+55 31 99123-4567,Fisioterapia Esportiva,95,Sem intercorrências. Tel familiar: (31) 98888-7766.
+104,Ana Clara Souza,123.456.789-00,ana.souza@exemplo.com,(31) 99876-5432,Ortopedia,94,Sessão de acompanhamento concluída com boa adesão aos exercícios.
